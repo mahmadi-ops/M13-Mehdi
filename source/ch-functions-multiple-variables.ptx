@@ -12,6 +12,6 @@
   <xi:include href="ch-14-4.ptx" />
   <xi:include href="directional-derivatives.ptx" />
   <xi:include href="TangentPlanesDifferentials.ptx" />
-  <!-- UNPOSTED <xi:include href="extreme-values-saddle-points.ptx" /> UNPOSTED -->
+  <xi:include href="extreme-values-saddle-points.ptx" />
   <!-- UNPOSTED <xi:include href="LagrangeMultipliers.ptx" /> UNPOSTED -->
 </chapter>
